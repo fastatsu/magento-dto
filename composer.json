@@ -1,0 +1,15 @@
+{
+    "name": "fastatsu/magento-dto",
+    "description": "Magento dtos, traits, enums",
+    "require": {
+        "fastatsu/data-mate": "^1 || dev-main"
+    },
+    "license": [
+        "MIT"
+    ],
+    "autoload": {
+        "psr-4": {
+            "Fastatsu\\MagentoDto\\": "src/"
+        }
+    }
+}
