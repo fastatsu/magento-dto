@@ -2,7 +2,7 @@
     "name": "fastatsu/magento-dto",
     "description": "Magento dtos, traits, enums",
     "require": {
-        "fastatsu/data-mate": "^1 || dev-main"
+        "fastatsu/data-mate": "dev-dev@dev"
     },
     "license": [
         "MIT"
